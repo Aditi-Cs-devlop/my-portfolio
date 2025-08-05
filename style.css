@@ -1,0 +1,352 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f0f;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.home-hero {
+    padding: 150px 20px;
+}
+
+.home-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #00ffff;
+}
+
+.home-hero p {
+    font-size: 1.5rem;
+    color: #cccccc;
+}
+
+.home-buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-button {
+    padding: 12px 24px;
+    background-color: #00ffff;
+    color: #0f0f0f;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #00cccc;
+    transform: translateY(-3px);
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(15, 15, 15, 0.8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #00ffff;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap; /* NEW — makes navbar wrap on smaller screens */
+    align-items: center;
+    justify-content: flex-end;
+}
+
+
+.nav-links a:hover {
+    color: #00ffff;
+}
+
+.nav-links a {
+    margin-left: 15px; /* From 20px to 15px */
+}
+
+
+.nav-links a.active {
+    color: #00ffff;
+    font-weight: bold;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(15, 15, 15, 0.8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;  /* Reduced padding for more space */
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;  /* Allow items to move to next line if needed */
+    justify-content: center;
+    overflow-x: auto; /* Allow horizontal scroll if overflow happens */
+}
+.navbar a {
+    padding: 10px 15px;
+    white-space: nowrap; /* Prevent text from breaking awkwardly */
+}
+
+
+/* Adjust Section Padding to Avoid Navbar Overlap */
+section {
+    padding-top: 100px;
+}
+
+.about-section {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.about-section h1 {
+    font-size: 3rem;
+    color: #00ffff;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.about-content img {
+    width: 250px;
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.about-content p {
+    max-width: 500px;
+    font-size: 1.1rem;
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.projects-section {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.projects-section h1 {
+    font-size: 3rem;
+    color: #00ffff;
+    margin-bottom: 40px;
+}
+
+.projects-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #1a1a1a;
+    padding: 20px;
+    width: 280px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #00ffff;
+}
+
+.project-card p {
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #00ffff;
+    color: #0f0f0f;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.project-card a:hover {
+    background-color: #00cccc;
+    transform: translateY(-2px);
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 255, 255, 0.2);
+}
+
+.recommendations-section {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.recommendations-section h1 {
+    font-size: 3rem;
+    color: #00ffff;
+    margin-bottom: 40px;
+}
+
+.recommendations-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.recommendation-card {
+    background: #1a1a1a;
+    color: #ccc;
+    padding: 20px;
+    width: 300px;
+    border-radius: 15px;
+    font-size: 0.95em;
+    line-height: 1.5;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 255, 255, 0.2);
+}
+
+.certificates-gallery {
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+}
+
+.certificates-gallery h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.certificate-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.certificate-images img {
+    width: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.certificate-images img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 255, 255, 0.2);
+}
+
+.contact-section {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.contact-section h1 {
+    font-size: 3rem;
+    color: #00ffff;
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    font-size: 1.2rem;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-link {
+    padding: 12px 24px;
+    background-color: #00ffff;
+    color: #0f0f0f;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-link:hover {
+    background-color: #00cccc;
+    transform: translateY(-3px);
+}
+
+.resume-button {
+    padding: 12px 24px;
+    background-color: #ff69b4;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.resume-button:hover {
+    background-color: #e055a4;
+    transform: translateY(-3px);
+}
